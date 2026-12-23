@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Something for Hanna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hearts" id="hearts"></div>
+
+    <main class="container">
+
+        <!-- PAGE 1: BIRTHDAY GREETING -->
+        <section class="page active" id="page1">
+            <p class="small-title">A SPECIAL DAY FOR SOMEONE SPECIAL</p>
+            <h1>Happy Birthday,<br><span>Hanna!</span></h1>
+            <p class="description">
+                Today is all about you.
+                I made something small, but hopefully meaningful,
+                just for you.
+            </p>
+            <button onclick="nextPage(2)">Open your little surprise ♡</button>
+            <p class="footer">Made with a little thought and sincerity.</p>
+        </section>
+
+        <!-- PAGE 2: APPRECIATION -->
+        <section class="page" id="page2">
+            <p class="small-title">A FEW WORDS ABOUT YOU</p>
+            <h2>What makes you <span>special</span></h2>
+
+            <div class="message-card">
+                <p>
+                    You're someone I genuinely admire.
+                    You're smart, kind, beautiful, and
+                    someone who values her family.
+                </p>
+                <p>
+                    Those little things say a lot about
+                    the person you are.
+                </p>
+                <p>
+                    I may not know everything about you,
+                    but from what I've seen, you have
+                    something truly special about you.
+                </p>
+            </div>
+
+            <button onclick="nextPage(3)">There's something else... ♡</button>
+        </section>
+
+        <!-- PAGE 3: BIRTHDAY WISH -->
+        <section class="page" id="page3">
+            <p class="small-title">A WISH JUST FOR YOU</p>
+            <h2>Before anything else...</h2>
+
+            <div class="message-card">
+                <p>
+                    I hope this new chapter of your life
+                    brings you happiness, genuine friendships,
+                    new opportunities, and countless reasons
+                    to smile.
+                </p>
+                <p>
+                    May you achieve the things you've been
+                    working hard for, and may your family
+                    always be surrounded by love and blessings.
+                </p>
+                <p>
+                    You deserve all the good things life has to offer.
+                </p>
+            </div>
+
+            <button onclick="nextPage(4)">One last thing... ♡</button>
+        </section>
+
+        <!-- PAGE 4: CONFESSION -->
+        <section class="page" id="page4">
+            <p class="small-title">SOMETHING I'VE BEEN WANTING TO SAY</p>
+            <h2>A little confession...</h2>
+
+            <div class="message-card confession">
+                <p>
+                    Hanna, I just want to be honest with you.
+                </p>
+                <p>
+                    Somewhere along the way, I started
+                    developing feelings for you.
+                </p>
+                <p>
+                    I like your personality, the way you are,
+                    and the little things that make you,
+                    well, you.
+                </p>
+                <p>
+                    I know we haven't had that many
+                    conversations yet, and there's still
+                    a lot for us to discover about each other.
+                </p>
+                <p>
+                    But I'd genuinely like to get to know you
+                    more, spend time with you, and see where
+                    things might go.
+                </p>
+                <p>
+                    There's no pressure to feel the same way.
+                    I just wanted you to know how I feel.
+                </p>
+                <p class="final-line">
+                    Happy Birthday again, Hanna. ♡
+                </p>
+            </div>
+
+            <button onclick="nextPage(5)">A final message ♡</button>
+        </section>
+
+        <!-- PAGE 5: ENDING -->
+        <section class="page" id="page5">
+            <div class="heart-icon">♡</div>
+            <p class="small-title">THAT'S ALL FOR NOW</p>
+            <h1>Enjoy your day,<br><span>Hanna!</span></h1>
+            <p class="description">
+                Thank you for taking the time to read
+                this little surprise.
+            </p>
+            <p class="final-line">With sincerity, someone who admires you. ♡</p>
+            <button onclick="nextPage(1)">Read it again</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
